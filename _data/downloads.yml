@@ -4,16 +4,17 @@
 # optional
 preview:
 
+  - 4.1.0-preview1
 
 stable:
 
-  - 4.0.7
-  - 3.4.11
+  - 4.0.10
+  - 3.4.13
 
 # optional
 security_maintenance:
 
-  - 3.3.12
+  - 3.3.14
 
 # optional
 eol:
