@@ -17,6 +17,8 @@ Her ana platform üstünde Ruby'yi kurmak için birkaç araç vardır:
   üçüncü taraf araçları ([rbenv][rbenv] ve [RVM][rvm]) kullanabilirsiniz.
 * macOS makinelerinde üçüncü taraf araçları ([rbenv][rbenv] ve [RVM][rvm]) kullanabilirsiniz.
 * Windows makinelerinde [RubyInstaller][rubyinstaller]'ı kullanabilirsiniz.
+  Yerel eklentilerin MSVC ile derlenip çalıştığını test etmek için
+  [resmi mswin derlemelerini][mswin] kullanın.
 
 Paket yönetim sistemleri ya da üçüncü taraf araçları kullanma hakkındaki
 ayrıntılar için [Kurulum][installation] sayfasına bakın.
@@ -34,50 +36,38 @@ sayfasına bakın. Ruby'yi derlerken bir sorunla karşılaşıyorsanız,
 yukarıda bahsedilen üçüncü taraf araçlardan birini kullanmayı düşünün.
 Bunlar size yardımcı olabilir.
 
-* **Kararlı sürümler:**
-  {% for version in site.data.downloads.stable %}
-  {% assign release = site.data.releases | where: "version", version | first %}
+* **Kararlı sürümler:**{% for version in site.data.downloads.stable %}{% assign release = site.data.releases | where: "version", version | first %}
   * [Ruby {{ release.version }}]({{ release.url.gz }})<br>
-    sha256: {{ release.sha256.gz }}
-  {% endfor %}
+    sha256: {{ release.sha256.gz }}{% endfor %}
 
 {% if site.data.downloads.preview %}
-* **Önizleme sürümleri:**
-  {% for version in site.data.downloads.preview %}
-  {% assign release = site.data.releases | where: "version", version | first %}
+* **Önizleme sürümleri:**{% for version in site.data.downloads.preview %}{% assign release = site.data.releases | where: "version", version | first %}
   * [Ruby {{ release.version }}]({{ release.url.gz }})<br>
-    sha256: {{ release.sha256.gz }}
-  {% endfor %}
+    sha256: {{ release.sha256.gz }}{% endfor %}
 {% endif %}
 
 {% if site.data.downloads.security_maintenance %}
-* **Güvenlik sürdürmesi sürecinde (yakında hayatının sonuna gelecek!):**
-  {% for version in site.data.downloads.security_maintenance %}
-  {% assign release = site.data.releases | where: "version", version | first %}
+* **Eski sürüm bakımı aşamasında (yakında desteği sona erecek!):**{% for version in site.data.downloads.security_maintenance %}{% assign release = site.data.releases | where: "version", version | first %}
   * [Ruby {{ release.version }}]({{ release.url.gz }})<br>
-    sha256: {{ release.sha256.gz }}
-  {% endfor %}
+    sha256: {{ release.sha256.gz }}{% endfor %}
 {% endif %}
 
 {% if site.data.downloads.eol %}
-* **Artık sürdürülmüyor (Hayatının sonuna gelmiş):**
-  {% for version in site.data.downloads.eol %}
-  {% assign release = site.data.releases | where: "version", version | first %}
+* **Artık bakımı yapılmıyor (EOL):**{% for version in site.data.downloads.eol %}{% assign release = site.data.releases | where: "version", version | first %}
   * [Ruby {{ release.version }}]({{ release.url.gz }})<br>
-    sha256: {{ release.sha256.gz }}
-  {% endfor %}
+    sha256: {{ release.sha256.gz }}{% endfor %}
 {% endif %}
 
-* **Anlıklar:**
-  * [Kararlı Anlık]({{ site.data.downloads.stable_snapshots[0].url.gz }}):
-    Bu, şu anki kararlı dalın son anlığının bir tar arşividir.
-    [Gecelik Anlık]({{ site.data.downloads.nightly_snapshot.url.gz }}):
+* **Anlık görüntüler:**{% for snapshot in site.data.downloads.stable_snapshots %}
+  * [{{ snapshot.branch }} dalının kararlı anlık görüntüsü]({{ snapshot.url.gz }}):
+    Bu, güncel `{{ snapshot.branch }}` dalının son anlık görüntüsünün bir tar arşividir.{% endfor %}
+  * [Gecelik Anlık Görüntü]({{ site.data.downloads.nightly_snapshot.url.gz }}):
     Bu, Git'de her ne varsa onun bir tar arşividir, gecelik olarak yapılır.
     Bu, hata ve başka sorunlar içerebilir, sorumluluğunu alarak kullanın!
 
 Belirli sürümler, özellikle daha eski sürümler ya da önizlemeler,
 hakkında daha fazla bilgi için, [Sürümler sayfası][releases]na bakın.
-Çeşitli Ruby dallarının şu anki sürdürme durumları hakkında bilgi
+Çeşitli Ruby dallarının güncel bakım durumları hakkında bilgi
 [Dallar sayfası][branches]nda bulunabilir.
 
 Ruby Subversion ve Git depoları hakkında bilgi için [Ruby
@@ -91,9 +81,10 @@ Lütfen yakınınızdaki bir yansıyı kullanmaya çalışın.
 
 [license]: {{ site.license.url }}
 [installation]: /tr/documentation/installation/
-[releases]: /en/downloads/releases/
-[branches]: /en/downloads/branches/
+[releases]: /tr/downloads/releases/
+[branches]: /tr/downloads/branches/
 [mirrors]: /en/downloads/mirrors/
 [rvm]: http://rvm.io/
 [rbenv]: https://github.com/rbenv/rbenv
 [rubyinstaller]: https://rubyinstaller.org/
+[mswin]: /tr/documentation/installation/#mswin

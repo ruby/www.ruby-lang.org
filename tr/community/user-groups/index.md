@@ -4,35 +4,48 @@ title: "Kullanıcı Grupları"
 lang: tr
 ---
 
-Programlama topluluğunda kullanıcı grupları belirli konularla ilgilenen kişiler
-için bir destek ağı oluşturur. Bunlar, becerilerinizi ve programcı ağınızı
-arttırmanız için mükemmel ortamlardır. Kullanıcı grupları gayrıresmidir ve
-yapıları gruptan gruba farklılık gösterir. Herkes kendi grubunu kurabilir ve
-kendi kurallarını ve planını ayarlayabilir.
+Programlama topluluğunda kullanıcı grupları, belirli konularla ilgilenen
+kişiler için destek ağları oluşturur. Becerilerinizi geliştirmek ve diğer
+programcılarla tanışmak için harika ortamlardır. Kullanıcı grupları
+gayriresmidir ve yapıları gruptan gruba farklılık gösterir. Herkes kendi
+grubunu kurabilir ve kendi kurallarını ve takvimini belirleyebilir.
 {: .summary}
 
 ### Ruby Kullanıcı Grupları
 
-Eğer diğer Ruby programcıları ile bir araya gelmek isterseniz, yerel bir
-kullanıcı grubu aradığınız şey olabilir. Ruby kullanıcı grupları tamamiyle
-Ruby'ye adanmıştır. Bu gruplar genelde aylık buluşmalar, bir e-posta listesi,
-bir websitesi, ve eğer şanslıysanız, sık kod yazma oturumları sağlar.
+Diğer Ruby programcıları ile bir araya gelmek istiyorsanız, yerel bir
+kullanıcı grubu tam aradığınız şey olabilir. Ruby kullanıcı grupları
+tamamen Ruby'ye adanmıştır. Genellikle aylık buluşmalar, bir e-posta
+listesi, bir web sitesi ve şanslıysanız sık sık kodlama oturumları
+(insanlara Ruby kodu yazma fırsatı vermeye ayrılmış buluşmalar) sunarlar.
 
-Ruby kullanıcı grupları hakkında bilgiler çeşitli websitelerinde bulunabilir:
+Ruby kullanıcı grupları hakkında bilgiler çeşitli web sitelerinde
+bulunabilir:
 
-[Ruby Meetup Groups][meetup]
-: Ruby Kullanıcı Grupları'nın önemli bir kısmı evleri olarak Meetup'ı
-  seçmiştir. Meetup, kullanıcı grupları için bazı araçlar sunar. Bunlardan
-  bazıları şunlardır: özel forumlar, duyurular için bir ortam, otomatik buluşma
-  hatırlatıcıları ve güzel bir RSVP sistemi.
+- [meetup.com üzerindeki Ruby Meetup Grupları][meetup]. Ruby kullanıcı
+  gruplarının önemli bir kısmı Meetup'ı kendilerine yuva olarak seçmiştir.
+  Meetup, kullanıcı grupları için özel forumlar, duyurular için bir alan,
+  otomatik buluşma hatırlatıcıları ve güzel bir katılım (RSVP) sistemi gibi
+  çeşitli araçlar sunar.
+- [RubyEvents.org][rc-meetups] artık dünyanın dört bir yanındaki Ruby Meetup
+  etkinliklerinin bir listesini sunuyor.
+- Ruby Meetup organizatörleri için bir [Google Grubu][meetups-google-group]
+  bulunmaktadır.
+- [OnRuby][onruby] - Bazı kullanıcı grupları OnRuby'de de bulunabilir.
+  OnRuby, buluşmalar düzenlemek için kullanılabilen, Ruby ile yazılmış açık
+  kaynaklı bir platformdur. [GitHub'da mevcuttur][onruby-github].
 
-### Kendi Grubunuzu Organize Etmek
+### Kendi Grubunuzu Kurmak
 
-Eğer kendi grubunuzu oluşturmak isterseniz, bölgenizde halihazırda bir Ruby
-kullanıcı grubu olmadığına emin olun. Büyük buluşmalar genellikle daha
-eğlencelidir, yani yakınlarda bir tane varsa, kendi grubunuzu oluşturmak iyi
-bir seçenek olmayabilir.
+Kendi grubunuzu kurmakla ilgileniyorsanız, bölgenizde zaten bir Ruby
+kullanıcı grubu olup olmadığını mutlaka öğrenin. Kendi grubunuzu nasıl
+başlatacağınız konusunda tavsiye arıyorsanız Meetup organizatörleri grubuna
+başvurun.
 
 
 
 [meetup]: https://www.meetup.com/topics/ruby/
+[onruby]: https://www.onruby.eu/
+[onruby-github]: https://github.com/phoet/on_ruby
+[rc-meetups]: https://www.rubyevents.org/events
+[meetups-google-group]: https://groups.google.com/g/ruby-meetups

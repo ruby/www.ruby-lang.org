@@ -10,8 +10,9 @@ Burada Ruby'nin güvenlik ile ilgili konuları hakkında bilgi bulacaksınız.
 ## Güvenlik Açıklarını Bildirme
 
 Ruby programlama dilindeki güvenlik açıkları
-[HackerOne'daki ödül programı sayfamız](https://hackerone.com/ruby) yoluyla
-bildirilmelidir. Lütfen bir sorun bildirmeden önce programımızın kapsamı
+[HackerOne'daki program sayfamız](https://hackerone.com/ruby) yoluyla ya da
+özel bir e-posta listesi olan security@ruby-lang.org adresine
+([PGP genel anahtarı](/security.asc)) e-posta göndererek bildirilmelidir. Lütfen bir sorun bildirmeden önce programımızın kapsamı
 hakkında özel ayrıntıları okuduğunuza emin olun. Geçerli bildirilen problemler
 düzeltmelerden sonra yayınlanacaktır.
 
@@ -23,20 +24,22 @@ Belirli bir Ruby gem'ini etkileyen bir sorun bulduysanız,
 [RubyGems.org'daki talimatları](http://guides.rubygems.org/security/#reporting-security-vulnerabilities)
 takip edin.
 
-Eğer HackerOne dışında güvenlik ekibi ile doğrudan temasa geçmeye ihtiyacınız
-varsa, özel bir e-posta listesi olan security@ruby-lang.org'a
-([PGP genel anahtarı](/security.asc)) e-posta gönderebilirsiniz.
+## Güvenlik E-posta Listesi
 
-E-posta listesinin üyeleri Ruby'yi sağlayan kişilerdir (Ruby işleyicileri ve
-diğer Ruby gerçeklemelerinin sahipleri, dağıtıcılar, PaaS platformcuları).
+security@ruby-lang.org e-posta listesinin üyeleri Ruby'yi sağlayan kişilerdir
+(Ruby işleyicileri ve diğer Ruby gerçeklemelerinin yazarları, dağıtıcılar,
+PaaS platformu sağlayıcıları).
+
 Üyeler bireysel kişiler olmalıdır, e-posta listelerine izin verilmez.
+Bu kuruluşlardan birini temsil ediyorsanız, listeye katılmak için lütfen
+bizimle iletişime geçin.
 
 ## Bilinen sorunlar
 
-_See the [English page](/en/security/) for a complete and up-to-date
-list of security vulnerabilities.
-The following list only includes the as yet translated
-security announcements, it might be incomplete or outdated._
+_Güvenlik açıklarının eksiksiz ve güncel listesi için
+[İngilizce sayfaya](/en/security/) bakın.
+Aşağıdaki liste yalnızca şimdiye kadar çevrilmiş güvenlik duyurularını
+içerir; eksik ya da güncel olmayabilir._
 
 İşte son sorunlar:
 
@@ -55,8 +58,8 @@ Daha fazla bilindik sorun:
   6 Şubat 2013'te yayınlanmıştır.
 * [Ruby 1.9 için hash seli DoS güvenlik açığı (CVE-2012-5371)][4]
   10 Kasım 2012'de yayınlanmıştır.
-* [Geçersiz bir NUL karakteri eklenerek istenmeyen dosya oluşturma
-  character (CVE-2012-4522)][5]
+* [Geçersiz bir NUL karakteri eklenmesinin neden olduğu istenmeyen dosya oluşturma
+  (CVE-2012-4522)][5]
   12 Ekim 2012'de yayınlanmıştır.
 * [Exception#to\_s / NameError#to\_s hakkında $SAFE kaçırma güvenlik açığı
   (CVE-2012-4464, CVE-2012-4466)][6]
