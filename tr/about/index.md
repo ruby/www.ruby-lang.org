@@ -187,9 +187,9 @@ Bunlar belirli durumlarda kullanışlıdır, diğer dil ya da ortamlara fazladan
 * [TruffleRuby][truffleruby], GraalVM'in üstünde çalışan yüksek performanslı bir Ruby gerçeklemesidir.
 * [mruby][mruby], bir uygulamaya bağlanıp gömülebilen hafif bir Ruby gerçeklemesidir.
   Geliştirilmesine Ruby'nin yaratıcısı Yukihiro “Matz” Matsumoto tarafından önderlik edilmektedir.
-* [IronRuby][ironruby], “.NET Web Çatısı'yla sıkı sıkıya bağlı” bir gerçeklemedir.
+* [IronRuby][ironruby], “.NET Framework ile sıkı sıkıya bütünleşik” bir gerçeklemedir.
 * [MagLev][maglev], “bütünleşik nesne sürekliliği ve dağıtılmış paylaşılan önbellekli hızlı, kararlı bir Ruby gerçeklemesidir”.
-* [Cardinal][cardinal], [Parrot][parrot] Sanal Makinesi için bir Ruby derleyicisidir” (Perl 6).
+* [Cardinal][cardinal], “[Parrot][parrot] Sanal Makinesi için bir Ruby derleyicisidir” (Perl 6).
 
 Daha tam bir liste için, [Müthiş Ruby'ler][awesome-rubies]e bakın.
 
@@ -219,4 +219,5 @@ Daha tam bir liste için, [Müthiş Ruby'ler][awesome-rubies]e bakın.
 [ironruby]: http://www.ironruby.net
 [maglev]: http://maglev.github.io
 [cardinal]: https://github.com/parrot/cardinal
+[parrot]: http://parrot.org
 [awesome-rubies]: https://github.com/planetruby/awesome-rubies

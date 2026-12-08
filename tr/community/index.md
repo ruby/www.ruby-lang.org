@@ -25,48 +25,43 @@ başlangıç önerisi var:
   e-posta listeleri cevap aramak için başvuracağınız ilk kaynaklardan
   biridir.
 
-[Ruby Discord Sunucusu][ruby-discord] (İngilizce)
-: Ruby Dili Discord Sunucusu, şunları yapabileceğiniz bir ortamdır:
-  Diğer Rubyciler ile konuşma, Ruby sorularınıza yanıt bulma ya da
-  diğerlerine yardım etme. Discord, genç geliştiriciler için iyi bir
+[Ruby Discord Sunucusu (davet bağlantısı)][ruby-discord] (İngilizce)
+: Ruby Dili Discord Sunucusu, diğer Rubycilerle sohbet edebileceğiniz,
+  Ruby sorularınıza yardım alabileceğiniz ya da başkalarına yardım
+  edebileceğiniz bir ortamdır. Discord, yeni geliştiriciler için iyi bir
   giriş noktasıdır ve katılması kolaydır.
 
-[Ruby Türkiye Slack Kanalı][ruby-turkiye-slack]
-: Kendi dilinizde sohbet etmek için IRC kanalına alternatif olarak oldukça
-  popüler olan bu Slack kanalını da kullanabilirsiniz.
-
 [IRC’de Ruby (#ruby)](https://web.libera.chat/#ruby) (İngilizce)
-: Ruby IRC Kanalı, diğer Ruby’cilerle sohbet etmek için harika bir
+: Ruby IRC Kanalı, diğer Rubycilerle sohbet etmek için harika bir
   yoldur.
 
 [Ruby Çekirdek](ruby-core/)
 : Şimdi Ruby’nin gelişimini takip etmek için mükemmel bir zaman. Eğer Ruby'ye
   yardım etmekle ilgileniyorsanız, buradan başlayın.
 
-[Ruby Hakkında Webloglar](weblogs/)
-: Ruby dünyasında, bloglarda konuşulmamış pek az şey vardır. Bu bölümde,
-  sizi ortama ısıtacak önerilerden oluşan bir liste bulunuyor.
+[Ruby Blogları ve Bültenleri](weblogs/)
+: Ruby topluluğundaki etkinliklerin ve gelişmelerin çoğu bloglar ve bültenler
+  üzerinden konuşulur. Bağlantıda kalmanız ve haberdar olmanız için derlenmiş
+  bir listeyi burada bulabilirsiniz.
 
 [Ruby Konferansları](conferences/)
-: Dünya çapındaki Ruby programcıları, Ruby konferansları sayesinde
-  Ruby’nin geleceğini tartışıyor, yenilikleri konuşuyor ve yeni
-  gelenlerle kaynaşıyorlar.
+: Dünyanın dört bir yanındaki Ruby programcıları giderek daha fazla
+  konferansa katılıyor. Bu konferanslarda süregelen çalışmalar hakkındaki
+  raporları paylaşıyor, Ruby’nin geleceğini tartışıyor ve Ruby topluluğuna
+  yeni katılanları karşılıyorlar.
+
+  Ayrıca Ruby konferanslarının ve konuşmalarının videolarını bulmak için
+  [RubyEvents.org](https://www.rubyevents.org/) adresini ziyaret edebilirsiniz.
 
 [Podcast'ler](podcasts/)
 : Ruby hakkındaki tartışmaları okumak yerine dinlemeyi tercih ediyorsanız,
-  bu müthiş Ruby podcast'lerinden birine girebilirsiniz. Bu Rubyciler, yeni
-  yayınları ve topluluk haberlerini paylaşmak, ve yoldaş Ruby geliştiricileri
-  ile görüşmek için podcast'lerini kullanırlar.
+  bu müthiş Ruby podcast'lerinden birini dinleyebilirsiniz. Bu Rubyciler
+  podcast'lerinde yeni sürümleri ve topluluk haberlerini ele alıyor, diğer
+  Ruby geliştiricileriyle röportajlar yapıyor.
 
-Genel Ruby Kaynakları
-: * [Ruby Central][ruby-central]
-  * [Açık Dizin Projesinde Ruby][ruby-opendir]
-  * [Açık Dizin Projesinde Rails][rails-opendir]
-
-
+[Ruby Central][ruby-central]
+: Ruby Central, dünya çapındaki Ruby topluluğunu desteklemeye adanmış kâr
+  amacı gütmeyen bir kuruluştur.
 
 [ruby-central]: http://rubycentral.org/
 [ruby-discord]: https://discord.gg/ad2acQFtkh
-[ruby-opendir]: https://dmoztools.net
-[rails-opendir]: https://dmoztools.net
-[ruby-turkiye-slack]: https://rubytr.herokuapp.com/

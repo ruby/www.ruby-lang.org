@@ -8,6 +8,12 @@ navigation:
     url: /tr/documentation/installation/
   - text: İndirin
     url: /tr/downloads/
+  - text: Sürümler
+    url: /tr/downloads/releases/
+  - text: Dallar
+    url: /tr/downloads/branches/
+  - text: Yansılar
+    url: /en/downloads/mirrors/
   - text: Paket Yöneticileri
     submenu:
     - text: rbenv
@@ -44,6 +50,8 @@ navigation:
       url: /tr/documentation/ruby-from-other-languages/to-ruby-from-php/
     - text: Python'dan Ruby'ye
       url: /tr/documentation/ruby-from-other-languages/to-ruby-from-python/
+  - text: SSS
+    url: /tr/documentation/faq/
   - text: Başlamak & Keşfedin
     submenu:
     - text: TryRuby
@@ -130,6 +138,11 @@ navigation:
     - text: Ruby Events
       url: https://www.rubyevents.org/
       external: true
+  - text: Kuruluşlar
+    submenu:
+    - text: Ruby Association
+      url: https://www.ruby.or.jp/en/
+      external: true
 - text: Haberler
   url: /tr/news/
   submenu:
@@ -211,6 +224,9 @@ footer:
     news_rss:
       text: Haberler RSS
       url: /tr/feeds/news.rss
+    privacy:
+      text: Gizlilik Politikası
+      url: /tr/privacy/
     ruby_license:
-      text: Ruby License
+      text: Ruby Lisansı
       url: /en/about/license.txt

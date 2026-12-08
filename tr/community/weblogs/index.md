@@ -1,51 +1,59 @@
 ---
 layout: page
-title: "Bloglar"
+title: "Bloglar ve Bültenler"
 lang: tr
 ---
 
-Ruby blogları son yıllarda patladı ve yeterince arandı, Ruby kodu paylaşan,
-yeni teknikleri tanımlayan ya da Ruby'nin geleceği hakkında tahminlerde bulunan
-yüzlerce blog bulabilirsiniz.
+Ruby blogları ve bültenleri son yıllarda patlama yaşadı. Biraz aramayla Ruby
+kodu parçaları paylaşan, yeni teknikleri anlatan ya da Ruby'nin geleceği
+hakkında tahminlerde bulunan yüzlerce blog keşfedebilirsiniz.
 {: .summary}
 
-### Ruby Bloglarını Bulun
+### Bültenler
 
-* [**RubyFlow**][rubyflow], “Ruby ve Rails topluluğu bağlantı kaydı”,
-  kütüphaneleri, blog gönderilerini, kılavuzları ve diğer Ruby kaynaklarını
-  barındıran bir Ruby haberleri sitesidir.
-* [**Rubyland**][rubyland] RSS beslemelerinde yer alan Ruby hakkındaki
-  haberleri ve blog gönderilerini birleştirir.
+* [**Ruby Weekly**][ruby-weekly]: Her hafta en ilginç Ruby makalelerini ve
+  haberlerini derleyen bir bülten.
+* [**Short Ruby Newsletter**][short-ruby-newsletter]: Ruby topluluğundaki
+  makalelerin, tartışmaların ve haberlerin haftalık özeti.
+
+### Ruby Bloglarını Keşfedin
+
+* [**RubyFlow**][rubyflow], “Ruby ve Rails topluluğunun bağlantı günlüğü”,
+  kütüphanelere, blog yazılarına, eğitimlere ve diğer Ruby kaynaklarına
+  bağlantılar içeren bir Ruby haber sitesidir.
+* [**Rubyland**][rubyland], Ruby hakkındaki haberleri ve blog yazılarını RSS
+  beslemelerinden toplar.
 
 ### Dikkate Değer Bloglar
 
-Birkaç dikkate değer blog, güncellemelerindeki sıklık ve doğrudanlıkları ile
-göze çarpmaktadır.
+Birkaç dikkate değer blog, güncellemelerinin sıklığı ve güncelliğiyle öne
+çıkmaktadır.
 
-* [**Ruby Weekly**][ruby-weekly]: Blogdan çok bir haber bülteni olsa da, Ruby
-  Weekly, her hafta en dikkat çeken makale ve haberleri sunmaktadır.
 * [**DEV Ruby Etiketi**][dev-ruby-tag], DEV Topluluğu içinde Ruby ile
-  etiketlenmiş tüm gönderileri içerir. DEV, kod tartışan ve hakkında blog yazan
-  binlerce yazılım geliştiricinin bulunduğu bir ağdır.
-* [**Riding Rails**][riding-rails], Ruby on Rails ekibinin resmi grup bloğudur.
-  Eğer Ruby on Rails koşuyorsanız, bu blog, güvenlik güncellemelerinin
-  bildirilmesi ve geniş Rails topluluğunun genel görünümü konularında
-  gereklidir.
+  etiketlenmiş tüm yazıların derlemesidir. DEV, kod hakkında blog yazan ve
+  tartışan binlerce yazılım geliştiricisinden oluşan bir ağdır.
+* [**Ruby on Rails Blogu**][ruby-on-rails-blog], Ruby on Rails ekibinin resmi
+  grup blogudur. Rails kullanıyorsanız, bu blog güvenlik güncellemelerinden
+  haberdar olmak ve geniş Rails topluluğuna genel bir bakış için vazgeçilmezdir.
+* [**Rails at Scale**][rails-at-scale], hem Ruby'yi hem de Rails'i ileriye
+  taşımak için yapılan son çalışmaların çoğunu ele alan yazılar içerir.
 
 ### Duymayan Kalmasın
 
-Eğer yukarıdaki bloglardan herhangi biri için bir şeyler yazmak isterseniz,
-yazarlar ile iletişime geçmelisiniz.
+Yukarıdaki bloglardan herhangi birine yazmakla ilgileniyorsanız, yazarlarıyla
+iletişime geçmelisiniz.
 
-Ruby ayrıca [reddit][reddit] ve [Hacker News][hn]'in programlama haberlerinde
-de yaygın bir konudur. Eğer oralarda bazı parlak kodlar bulursan, mutlaka
-paylaş!
+Ruby, [reddit][reddit] ve [Hacker News][hn] sitelerinin programlama
+haberlerinde de sık konuşulan bir konudur. Harika bir kod bulursanız,
+paylaşmayı unutmayın!
 
 
 [rubyflow]: http://www.rubyflow.com/
 [rubyland]: http://rubyland.news/
 [ruby-weekly]: https://rubyweekly.com/
 [dev-ruby-tag]: https://dev.to/t/ruby
-[riding-rails]: http://weblog.rubyonrails.org/
+[ruby-on-rails-blog]: https://rubyonrails.org/blog/
 [reddit]: http://www.reddit.com/r/ruby
 [hn]: http://news.ycombinator.com/
+[short-ruby-newsletter]: https://newsletter.shortruby.com/
+[rails-at-scale]: https://railsatscale.com/

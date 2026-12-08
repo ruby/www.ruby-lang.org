@@ -46,16 +46,21 @@ sistemde var olan kurulum yöntemlerinden herhangi birini kullanmak için
   * [FreeBSD](#freebsd)
   * [OpenBSD](#openbsd)
   * [OpenIndiana](#openindiana)
-  * [Windows Package Manager](#winget)
+  * [Windows Paket Yöneticisi](#winget)
+  * [Windows için Chocolatey paket yöneticisi](#chocolatey)
   * [Diğer Dağıtımlar](#other-systems)
 * [Kurucular](#installers)
   * [ruby-build](#ruby-build)
   * [ruby-install](#ruby-install)
   * [RubyInstaller](#rubyinstaller) (Windows)
+  * [mswin derlemeleri ve rbmanager](#mswin) (Windows)
   * [Ruby Stack](#rubystack)
 * [Yöneticiler](#managers)
+  * [asdf-vm](#asdf-vm)
   * [chruby](#chruby)
+  * [mise-en-place](#mise-en-place)
   * [rbenv](#rbenv)
+  * [Windows için rbenv](#rbenv-for-windows)
   * [RVM](#rvm)
   * [uru](#uru)
 * [Kaynaktan inşa etme](#building-from-source)
@@ -78,7 +83,7 @@ numarası ile eşleştiğini kontrol edin. Ya da adanmış bir [kurucu][installe
 kullanın.
 
 
-### apt  (Debian ya da Ubuntu)
+### apt (Debian ya da Ubuntu)
 {: #apt}
 
 Debian GNU/Linux ve Ubuntu, apt paket yöneticisini kullanır. Bunu şu şekilde
@@ -145,8 +150,6 @@ sadece şunu yapın:
 {% highlight sh %}
 $ sudo pacman -S ruby
 {% endhighlight %}
-
-Bu, son kararlı Ruby sürümünü kurmalıdır.
 
 
 ### Homebrew (macOS)
@@ -215,11 +218,31 @@ yol olabilir.
 ### Windows Paket Yöneticisi
 {: #winget}
 
-Windows'ta Ruby'yi kurmak için [Windows Paket Yöneticisi CLI](https://github.com/microsoft/winget-cli)'ını kullanabilirsiniz:
+Windows'ta Ruby'yi kurmak için [Windows Paket Yöneticisi CLI](https://github.com/microsoft/winget-cli)'ını
+kullanabilirsiniz:
+
+{% highlight powershell %}
+> winget install RubyInstallerTeam.Ruby.{MAJOR}.{MINOR}
+# Örnek
+> winget install RubyInstallerTeam.Ruby.3.2
+# Mevcut tüm sürümleri görmek için
+> winget search RubyInstallerTeam.Ruby
+# Not: Ruby'yi projeler için kuruyorsanız RubyWithDevKit'i kurmak isteyebilirsiniz
+> winget install RubyInstallerTeam.RubyWithDevKit.3.2
+{% endhighlight %}
+
+### Windows için Chocolatey paket yöneticisi
+{: #chocolatey}
+
+Windows'ta Ruby'yi kurmak için [Chocolatey Paket Yöneticisi](https://chocolatey.org/install)'ni
+de kullanabilirsiniz:
 
 {% highlight sh %}
-> winget install RubyInstallerTeam.Ruby
+> choco install ruby
 {% endhighlight %}
+
+Var olan `msys2` kurulumunu yeniden kullanır ya da eksiksiz bir Ruby
+geliştirme ortamı için kendi `msys2` kurulumunu yapar.
 
 ### Diğer Dağıtımlar
 {: #other-systems}
@@ -271,6 +294,30 @@ ayarlamak için size gereken her şeyi verir.
 Sadece indirin, çalıştırın, ve her şey tamam!
 
 
+### mswin derlemeleri ve rbmanager
+{: #mswin}
+
+ruby-lang.org, Windows için Microsoft Visual C++ (mswin) ile derlenmiş,
+x64 ve arm64 mimarilerine yönelik resmi Ruby paketleri sunar.
+Bunları, yerel eklentilerin MSVC ile derlenip çalıştığını test etmek için
+kullanın. Windows'ta varsayılan tercih, önceden derlenmiş gem'lerin
+çoğunun hedeflediği [RubyInstaller](#rubyinstaller) olmaya devam eder.
+
+[rbmanager][rbmanager] bu paketleri kurar ve aralarında geçiş yapar.
+[Sürümler][rbmanager-releases] sayfasından `rb-x64.exe` dosyasını
+(ARM64'te `rb-arm64.exe`) indirin ve şunu çalıştırın:
+
+{% highlight powershell %}
+> .\rb-x64.exe setup
+# Yeni bir uçbirim açın, ardından:
+> rb install 4.0
+{% endhighlight %}
+
+`rb setup`, `rb` komutunu PATH'inize ekler ve paketlerin ihtiyaç duyduğu
+[Microsoft Visual C++ Redistributable][vc-redist] paketini kurmayı önerir.
+Paketler ayrıca [zip dosyaları][mswin-packages] olarak da mevcuttur.
+
+
 ### Ruby Stack
 {: #rubystack}
 
@@ -304,6 +351,16 @@ Ruby'yi kurmak için [asdf-ruby][asdf-ruby] ([ruby-build](#ruby-build)'ı kullan
 Ruby'leri yönetebilir.
 
 
+### mise-en-place
+{: #mise-en-place}
+
+[mise-en-place][mise-en-place], ek araçlara ihtiyaç duymadan birden çok Ruby
+arasında geçiş yapmanıza imkan sağlar. Kurulumları otomatik olarak yönetir ve
+Ruby ile yazılmış komut satırı araçlarının sürümlerini yönetmek için bir
+[gem arka ucu](https://mise.jdx.dev/dev-tools/backends/gem.html) içerir.
+UNIX benzeri işletim sistemlerini ve Windows'u destekler.
+
+
 ### rbenv
 {: #rbenv}
 
@@ -313,12 +370,30 @@ yapabilir. Her iki araç da macOS, Linux, ve diğer UNIX benzeri işletim
 sistemlerinde kullanılabilir.
 
 
+### Windows için rbenv
+{: #rbenv-for-windows}
+
+[Windows için rbenv][rbenv-for-windows], Windows üzerinde Ruby'nin birden çok
+kurulumunu kurup yönetmenize imkan sağlar. PowerShell ile yazılmıştır, böylece
+Windows kullanıcılarına Ruby'yi kullanmanın yerel bir yolunu sunar. Ayrıca
+komut satırı arayüzü, UNIX benzeri sistemlerdeki [rbenv][rbenv] ile uyumludur.
+
+
 ### RVM ("Ruby Version Manager")
 {: #rvm}
 
 [RVM][rvm], sisteminizde Ruby'nin birden çok kurulumunu kurup yönetmenize imkan
 sağlar. Ayrıca farklı gem kümelerini yönetmek için de kullanılabilir. macOS,
 Linux, ve diğer UNIX benzeri işletim sistemlerinde kullanılabilir.
+
+
+### RVM 4 Windows
+{: #rvm-windows}
+
+[RVM 4 Windows][rvm-windows], Windows üzerinde Ruby'nin birden çok kurulumunu
+kurup yönetmenize imkan sağlar. Orijinal RVM'in bir klonudur ve orijinal RVM
+ile aynı komut satırı arayüzünü sunarak hem klasik komut satırını hem de
+PowerShell'i destekler.
 
 
 ### uru
@@ -351,12 +426,18 @@ olabilir, çünkü kurulan Ruby herhangi bir araç tarafından yönetilmeyecekti
 
 
 [rvm]: http://rvm.io/
+[rvm-windows]: https://github.com/magynhard/rvm-windows#readme
 [rbenv]: https://github.com/rbenv/rbenv#readme
+[rbenv-for-windows]: https://github.com/RubyMetric/rbenv-for-windows#readme
 [ruby-build]: https://github.com/rbenv/ruby-build#readme
 [ruby-install]: https://github.com/postmodern/ruby-install#readme
 [chruby]: https://github.com/postmodern/chruby#readme
 [uru]: https://bitbucket.org/jonforums/uru
 [rubyinstaller]: https://rubyinstaller.org/
+[rbmanager]: https://github.com/ruby/rbmanager#readme
+[rbmanager-releases]: https://github.com/ruby/rbmanager/releases/latest
+[vc-redist]: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+[mswin-packages]: https://cache.ruby-lang.org/pub/ruby/binaries/mswin64/
 [rubystack]: http://bitnami.com/stack/ruby/installer
 [openindiana]: http://openindiana.org/
 [gentoo-ruby]: http://www.gentoo.org/proj/en/prog_lang/ruby/
@@ -366,8 +447,10 @@ olabilir, çünkü kurulan Ruby herhangi bir araç tarafından yönetilmeyecekti
 [terminal]: https://en.wikipedia.org/wiki/List_of_terminal_emulators
 [download]: /tr/downloads/
 [installers]: /tr/documentation/installation/#installers
-[github-ruby]: https://github.com/ruby/ruby
+[building-ruby]: https://docs.ruby-lang.org/en/master/contributing/building_ruby_md.html
 [wsl]: https://docs.microsoft.com/en-us/windows/wsl/about
 [asdf-vm]: https://asdf-vm.com/
 [asdf-ruby]: https://github.com/asdf-vm/asdf-ruby
+[mise-en-place]: https://mise.jdx.dev
+[mise-en-place-ruby]: https://mise.jdx.dev/lang/ruby.html
 [openbsd-current-ruby-ports]: https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/lang/ruby/?only_with_tag=HEAD
