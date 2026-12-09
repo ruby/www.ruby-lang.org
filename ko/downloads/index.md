@@ -44,7 +44,7 @@ Ruby를 소스에서 빌드하려면 [설치][installation] 페이지에서
 {% endif %}
 
 {% if site.data.downloads.security_maintenance %}
-* **보안 유지보수 단계(곧 EOL 예정!):**{% for version in site.data.downloads.security_maintenance %}{% assign release = site.data.releases | where: "version", version | first %}
+* **레거시 유지보수 단계(곧 EOL 예정!):**{% for version in site.data.downloads.security_maintenance %}{% assign release = site.data.releases | where: "version", version | first %}
   * [Ruby {{ release.version }}]({{ release.url.gz }})<br>
     sha256: {{ release.sha256.gz }}{% endfor %}
 {% endif %}
