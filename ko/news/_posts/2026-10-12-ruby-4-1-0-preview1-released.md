@@ -31,9 +31,9 @@ Ractor를 더 안정적이고, 빠르고, 사용하기 쉽게 만들기 위해 �
 
   * `Ractor#value`는 값을 한 번만 반환합니다. 두 번째 호출은
     `Ractor::Error`를 발생시킵니다.
-  * `GC.disable`/`GC.enable`은 프로세스 전체 스위치에 대한 Ractor별
-    보류로 동작합니다. 한 Ractor의 `GC.enable`이 더 이상 다른 Ractor의
-    `GC.disable`을 덮어쓰지 않습니다.
+  * `GC.disable`/`GC.enable`은 프로세스 전체에 하나뿐인 스위치를 Ractor마다
+    따로 거는 방식으로 동작합니다. 이제 한 Ractor가 `GC.enable`을 호출해도
+    다른 Ractor의 `GC.disable`은 풀리지 않습니다.
   * `ObjectSpace.each_object`는 호출한 Ractor 자신의 객체와
     다른 Ractor의 공유 가능 객체를 열거합니다(`ObjectSpace.dump_all`은 여전히
     모든 것을 다룹니다).
