@@ -229,7 +229,7 @@ to install Ruby:
 {% highlight powershell %}
 > winget install RubyInstallerTeam.Ruby.{MAJOR}.{MINOR}
 # Example
-> winget install RubyInstallerTeam.Ruby.3.2
+> winget install RubyInstallerTeam.Ruby.4.0
 # To see all versions available
 > winget search RubyInstallerTeam.Ruby
 # Note: if you are installing ruby for projects, you may want to install RubyWithDevKit
