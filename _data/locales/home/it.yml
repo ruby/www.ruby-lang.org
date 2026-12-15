@@ -1,9 +1,4 @@
-meta_description: "Il migliore amico del programmatore"
-
 hero:
-  tagline: "Il migliore amico del programmatore"
-  loader_alt: "Caricamento in corso…"
-  gem_alt: "Ruby"
   since: "Dal"
   year: "1995"
   title: "Ruby"
@@ -11,15 +6,16 @@ hero:
   download_button: "Scarica"
   or: "oppure"
   learn_more: "Scopri di più"
+  tagline: "Il migliore amico del programmatore"
 
 try_ruby:
   title: "Prova Ruby!"
   description: "Prova Ruby subito nel browser"
   button_url: "https://try.ruby-lang.org/"
-  cta_button: "PROVA!"
-  link_text: "Prova Ruby"
   bottom_text: "Vuoi saperne di più o provare Ruby?"
   bottom_link_url: "https://try.ruby-lang.org/"
+  button_text: "PROVA!"
+  bottom_link_text: "Prova Ruby"
 
 why_ruby:
   title: Perché Ruby?
@@ -27,9 +23,9 @@ why_ruby:
   features:
     - id: ecosystem
       title: Ecosistema
-      read: Gemme per ogni tipo di sviluppo.<br />Strumenti maturi e pronti all’uso.
+      read: Gem per ogni tipo di sviluppo.<br />Strumenti maturi e pronti all’uso.
       copy: |
-        Ruby dispone di un’enorme collezione di librerie, le gemme, che coprono lo sviluppo web,
+        Ruby dispone di un’enorme collezione di librerie, le gem, che coprono lo sviluppo web,
         l’elaborazione dati e molto altro. Con framework consolidati come Rails e toolchain complete,
         puoi riutilizzare risorse eccellenti e realizzare rapidamente applicazioni di qualità,
         senza reinventare la ruota.
@@ -40,7 +36,7 @@ why_ruby:
           title: Creatore di Ruby
         content: |
           Quando ho rilasciato Ruby al mondo, non immaginavo che da lì sarebbe nato un ecosistema così ricco.
-          Oltre 200.000 gemme, Ruby on Rails, RSpec, Bundler: è stata la comunità a crearli e a farli crescere.
+          Oltre 200.000 gem, Ruby on Rails, RSpec, Bundler: è stata la comunità a crearli e a farli crescere.
           Il mio desiderio di «rendere felici i programmatori» si è realizzato in modi che da solo non avrei potuto raggiungere.
 
     - id: simple
@@ -48,7 +44,7 @@ why_ruby:
       read: Facile da scrivere, facile da leggere.<br />Una sintassi naturale, quasi parlata.
       copy: |
         Ruby offre una sintassi semplice e intuitiva, che si legge come il linguaggio naturale.
-        Con meno simboli ostici e meno codice di rito, il linguaggio ti aiuta a esprimere direttamente ciò che vuoi fare.
+        Con meno simboli ostici e meno codice ripetitivo, il linguaggio ti aiuta a esprimere direttamente ciò che vuoi fare.
         Poca ripetizione e alta leggibilità: ideale per chi inizia e comodo per chi mantiene progetti complessi.
       comment:
         author:
@@ -67,7 +63,6 @@ why_ruby:
         La sintassi espressiva di Ruby permette di condensare logiche complesse in poche righe.
         Metaprogrammazione, blocchi e altre funzionalità potenti riducono la duplicazione e ti permettono di concentrarti sul problema da risolvere.
         Con framework di test solidi puoi mantenere alta la qualità pur iterando in fretta.
-
       comment:
         author:
           id: pragdave
@@ -86,7 +81,6 @@ why_ruby:
         La comunità Ruby vive il motto «Matz is nice and so we are nice (MINASWAN)»:
         accoglie principianti ed esperti. Conferenze e meetup in ogni continente favoriscono scambio e relazioni.
         È una comunità accogliente e duratura, dove ci si aiuta a crescere insieme.
-
       comment:
         author:
           id: amanda
