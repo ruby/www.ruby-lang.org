@@ -30,10 +30,10 @@ Ascolta notizie, interviste e discussioni su Ruby e sulla sua comunità.
 
 ### Partecipare
 
-I conduttori dei podcast cercano sempre ospiti. Se avete esperienze su
-Ruby da condividere, contattate i creatori di questi programmi.
+I conduttori dei podcast cercano sempre ospiti. Se hai esperienze su
+Ruby da condividere, contatta i creatori di questi programmi.
 
-Potete anche avviare un vostro podcast su Ruby e farlo aggiungere a questo elenco!
+Puoi anche avviare un tuo podcast su Ruby e farlo aggiungere a questo elenco!
 
 [onrails]: https://podcast.rubyonrails.org/
 [rooftop_ruby]: https://www.rooftopruby.com
