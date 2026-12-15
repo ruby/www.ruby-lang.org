@@ -4,8 +4,8 @@ title: "Linee guida di condotta della comunità Ruby"
 lang: it
 ---
 
-Abbiamo scelto le seguenti linee guida di condotta sulla base di una bozza
-iniziale proposta del codice di condotta di PostgreSQL, per la comunità degli
+Abbiamo scelto le seguenti linee guida di condotta sulla base di una prima
+bozza del codice di condotta di PostgreSQL, per la comunità degli
 sviluppatori Ruby, al fine di una collaborazione sicura e produttiva.
 Ogni comunità legata a Ruby (conferenze, ecc.) può adottare un proprio codice
 di condotta.
