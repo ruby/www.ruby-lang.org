@@ -82,8 +82,8 @@
 # 4.0 series
 
 - version: 4.0.10
-  date: 2026-11-18
-  post: /en/news/2026/11/18/ruby-4-0-10-released/
+  date: 2026-12-18
+  post: /en/news/2026/12/18/ruby-4-0-10-released/
   url:
     gz:  https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
     zip: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.zip
