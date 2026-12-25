@@ -645,10 +645,10 @@ Ruby 4.1은 RubyGems와 Bundler 버전 4를 포함합니다. 자세한 내용은
   MinGW는 지원되지 않습니다.  [[Feature #18439]]
 
 자세한 내용은 [NEWS](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html)
-또는 [커밋 로그](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }})를
+또는 [커밋 로그](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }})를
 참조하세요.
 
-이러한 변경 사항에 따라, Ruby 4.0.0 이후로 [파일 {{ release.stats.files_changed }}개 변경, {{ release.stats.insertions }}줄 추가(+), {{ release.stats.deletions }}줄 삭제(-)](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)가
+이러한 변경 사항에 따라, Ruby 4.0.0 이후로 [파일 {{ release.stats.files_changed }}개 변경, {{ release.stats.insertions }}줄 추가(+), {{ release.stats.deletions }}줄 삭제(-)](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)가
 이루어졌습니다!
 
 ## 다운로드

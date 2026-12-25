@@ -645,10 +645,10 @@ The following APIs, which have been deprecated for many years, are removed.
   and MinGW is not.  [[Feature #18439]]
 
 See [NEWS](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html)
-or [commit logs](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }})
+or [commit logs](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }})
 for more details.
 
-With those changes, [{{ release.stats.files_changed }} files changed, {{ release.stats.insertions }} insertions(+), {{ release.stats.deletions }} deletions(-)](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)
+With those changes, [{{ release.stats.files_changed }} files changed, {{ release.stats.insertions }} insertions(+), {{ release.stats.deletions }} deletions(-)](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)
 since Ruby 4.0.0!
 
 ## Download

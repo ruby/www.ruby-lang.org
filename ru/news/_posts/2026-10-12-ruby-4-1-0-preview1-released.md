@@ -455,9 +455,9 @@ Ruby 4.1 представляет локальный GC для Ractor, подд�
 
 * YJIT теперь поддерживает Windows (mswin) на процессорах x64. Конфигурация осуществляется с помощью `win32\configure.bat --enable-yjit`, для чего требуется `rustc` с таргетом `x86_64-pc-windows-msvc`. Поддерживается только релизная сборка; MinGW не поддерживается. [[Feature #18439]]
 
-Подробности можно узнать в [NEWS](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html) или [журнале коммитов](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}).
+Подробности можно узнать в [NEWS](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html) или [журнале коммитов](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}).
 
-С момента выпуска Ruby 4.0.0 [изменено {{ release.stats.files_changed }} файлов, добавлено {{ release.stats.insertions }} строк(+), удалено {{ release.stats.deletions }} строк(-)](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)!
+С момента выпуска Ruby 4.0.0 [изменено {{ release.stats.files_changed }} файлов, добавлено {{ release.stats.insertions }} строк(+), удалено {{ release.stats.deletions }} строк(-)](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)!
 
 ## Скачать
 

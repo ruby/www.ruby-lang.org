@@ -535,9 +535,9 @@ Ruby 4.1 捆绑了 RubyGems 和 Bundler 版本 4。 有关详细信息，请参�
   [[Feature #18439]]
 
 更多详情，可参见 [新闻](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html)
-或 [提交日志](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }})。
+或 [提交日志](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }})。
 
-自 Ruby 4.0.0 以来，这些变更共计： [{{ release.stats.files_changed }} 个文件变更，新增 {{ release.stats.insertions }} 行(+)，删除 {{ release.stats.deletions }} 行(-)](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)！
+自 Ruby 4.0.0 以来，这些变更共计： [{{ release.stats.files_changed }} 个文件变更，新增 {{ release.stats.insertions }} 行(+)，删除 {{ release.stats.deletions }} 行(-)](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)！
 
 ## 下载
 
