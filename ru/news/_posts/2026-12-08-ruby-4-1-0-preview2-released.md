@@ -646,10 +646,10 @@ lang: ru
 
 Подробности можно найти
 в [заметках о релизе](https://docs.ruby-lang.org/en/{{ release.tag }}/NEWS_md.html)
-или в [истории коммитов](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}).
+или в [истории коммитов](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}).
 
 С момента выхода Ruby 4.0.0
-[изменено файлов — {{ release.stats.files_changed }}, добавлено строк (+) — {{ release.stats.insertions }}, удалено строк (-) — {{ release.stats.deletions }}](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)!
+[изменено файлов — {{ release.stats.files_changed }}, добавлено строк (+) — {{ release.stats.insertions }}, удалено строк (-) — {{ release.stats.deletions }}](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)!
 
 ## Скачать
 

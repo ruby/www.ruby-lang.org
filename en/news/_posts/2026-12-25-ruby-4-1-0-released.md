@@ -178,9 +178,9 @@ Ruby 4.1 bundles RubyGems and Bundler 4.1.
 
 31 default gems and 24 bundled gems are updated. See NEWS for their versions.
 
-See [NEWS](https://docs.ruby-lang.org/en/4.1/NEWS_md.html) or [commit logs](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}) for more details.
+See [NEWS](https://docs.ruby-lang.org/en/4.1/NEWS_md.html) or [commit logs](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}) for more details.
 
-With those changes, [{{ release.stats.files_changed }} files changed, {{ release.stats.insertions }} insertions(+), {{ release.stats.deletions }} deletions(-)](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket) since Ruby 4.0.0!
+With those changes, [{{ release.stats.files_changed }} files changed, {{ release.stats.insertions }} insertions(+), {{ release.stats.deletions }} deletions(-)](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket) since Ruby 4.0.0!
 
 Merry Christmas, a Happy New Year, and Happy Hacking with Ruby 4.1!
 
