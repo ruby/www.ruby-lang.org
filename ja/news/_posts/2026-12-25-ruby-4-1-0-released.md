@@ -176,9 +176,9 @@ Ruby 4.1 には RubyGems と Bundler 4.1 が同梱されています。
 
 31 の default gem と 24 の bundled gem を更新しました。それぞれのバージョンは NEWS を参照してください。
 
-より詳細な情報は [NEWS](https://github.com/ruby/ruby/blob/{{ release.tag }}/NEWS.md) か [commit logs](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}) を参照してください。
+より詳細な情報は [NEWS](https://github.com/ruby/ruby/blob/{{ release.tag }}/NEWS.md) か [commit logs](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}) を参照してください。
 
-これらの変更により、Ruby 4.0.0 から [{{ release.stats.files_changed }} ファイルが変更され、{{ release.stats.insertions }} 行が追加され、{{ release.stats.deletions }} 行が削除されました](https://github.com/ruby/ruby/compare/v4_0_0...{{ release.tag }}#file_bucket)。
+これらの変更により、Ruby 4.0.0 から [{{ release.stats.files_changed }} ファイルが変更され、{{ release.stats.insertions }} 行が追加され、{{ release.stats.deletions }} 行が削除されました](https://github.com/ruby/ruby/compare/v4.0.0...{{ release.tag }}#file_bucket)。
 
 メリークリスマス、良いお年を、そして Happy Hacking with Ruby 4.1!
 
