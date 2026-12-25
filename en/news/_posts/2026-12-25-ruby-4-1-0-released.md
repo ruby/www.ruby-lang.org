@@ -8,7 +8,7 @@ lang: en
 ---
 
 {% assign release = site.data.releases | where: "version", "4.1.0" | first %}
-We are pleased to announce the release of Ruby {{ release.version }}. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements.
+We are pleased to announce the release of Ruby {{ release.version }}. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography across the standard libraries, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements.
 
 ## ZJIT gets faster
 
@@ -64,7 +64,7 @@ Ruby 4.1's notable changes related to PQC:
   support ML-DSA, and `gem install -P HighSecurity` verifies such
   signatures. RubyGems and Bundler also accept ML-DSA client
   certificates for gem servers. [[GH-rubygems #9697]] [[GH-rubygems #10174]]
-* dRuby (the `drb` library) supports PQC over the drbssl
+* dRuby (the drb library) supports PQC over the drbssl
   protocol with both the existing `:SSL*` config options and the new
   `:SSLContext` option added in Ruby 4.1. When both peers use OpenSSL 3.5
   or later, a hybrid PQC key exchange such as X25519MLKEM768 is used by
