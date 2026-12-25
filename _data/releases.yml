@@ -21,6 +21,35 @@
 
 # 4.1 series
 
+- version: 4.1.0
+  date: 2026-12-25
+  post: /en/news/2026/12/25/ruby-4-1-0-released/
+  tag: v4.1.0
+  stats:
+    files_changed: 6817
+    insertions: 461064
+    deletions: 266492
+  url:
+    gz:  https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    zip: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.zip
+    xz:  https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.xz
+  size:
+    gz:  28405634
+    zip: 34204171
+    xz:  21786944
+  sha1:
+    gz:  0c02e5e6cdb8f626bd47ecff81263671b753488c
+    zip: 5888318374d5cfc6091a13eee4b3ac3ae0d2f251
+    xz:  8fc8a70eb6de8f2fb7313372cafb715c33075cca
+  sha256:
+    gz:  26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    zip: ceea1ac8ca8e9d33f5a97b5ba47886d29ad79ebbb46bc3b7377cd66b85b16795
+    xz:  8376efd7f7bc01d7ab3af91da06f84eac2116092a06f1d01123eef4c0aba0236
+  sha512:
+    gz:  47eb0f033c81f84fa013c0b0cda1f2feac9801799f8f94b294317933b5e3d59dbee28035c0d67c5c278dac169e2a5d21c48eaa87a5fedd187b9be87d36647cea
+    zip: b43063baf4505b61c7fad99807f4a9d29927c52fd083583d62eaaf063cecc71fe18ab93610a4b024cfdce5836266fcb4bbb3fb648c97f3063a5bf82c02fc8072
+    xz:  c6d9370b576ac9e0481271c033ad1022e0ef323ae6becd2f202aa72b383d60d606faf9f993cd7f6775d63718b1ed39327d674084e73ff8a44bf27738a2692dcd
+
 - version: 4.1.0-preview2
   date: 2026-12-08
   post: /en/news/2026/12/08/ruby-4-1-0-preview2-released/
