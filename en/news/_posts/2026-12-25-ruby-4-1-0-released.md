@@ -8,7 +8,7 @@ lang: en
 ---
 
 {% assign release = site.data.releases | where: "version", "4.1.0" | first %}
-We are pleased to announce the release of Ruby {{ release.version }}. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography across the standard libraries, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements.
+We are pleased to announce the release of Ruby {{ release.version }}. Ruby 4.1 makes ZJIT faster, lowers memory usage, supports post-quantum cryptography across the standard libraries, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements.
 
 ## ZJIT gets faster
 
