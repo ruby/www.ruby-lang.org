@@ -89,7 +89,7 @@ Here is a simple benchmark: the main Ractor (or parent process) generates 20000Ã
 
 Ruby 4.1 Ractors are 8.6x faster than Ruby 4.0 with 16 workers, and faster than forked processes with 8 or more.
 
-We have also improved the Ractor specification to make Ractor programs easier to write and reason about. For example, a class can now be modified only by the Ractor that created it, a `Ractor.new` block can read outer local variables that refer to shareable objects, and receiving accepts a `timeout:`. See [NEWS](NEWS.md) for details.
+We have also improved the Ractor specification to make Ractor programs easier to write and reason about. For example, a class can now be modified only by the Ractor that created it, a `Ractor.new` block can read outer local variables that refer to shareable objects, and receiving accepts a `timeout:`. See [NEWS](https://docs.ruby-lang.org/en/4.1/NEWS_md.html) for details.
 
 With these and other performance improvements, such as a more scalable M:N thread scheduler, and the specification improvements, `Ractor.new` no longer prints the "experimental" warning. Ractor is still experimental, but it is now much closer to leaving that status.
 
