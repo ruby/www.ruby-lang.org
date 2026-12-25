@@ -207,6 +207,22 @@ Merry Christmas, a Happy New Year, and Happy Hacking with Ruby 4.1!
       SHA256: {{ release.sha256.zip }}
       SHA512: {{ release.sha512.zip }}
 
+Binary packages for Windows (mswin) are also available. They need the [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+
+* <https://cache.ruby-lang.org/pub/ruby/binaries/mswin64/ruby-4.1.0-x64-mswin64_140.zip>
+
+      SIZE: 22363311
+      SHA1: 20038c054819dd4230403c055a59d9fc2d22fb0c
+      SHA256: b08ffbb1931dd84302df00c7fd0d519bef256b992b9900529e98f2460bdcb965
+      SHA512: e09636ef76b252682c6f97a93140bfaa00e4f7daf2150aadadb54dca81a7f11e40bcb10d35bdb61da02b5930cd52741abfa4a704b1cc4f6128970cecba69ef13
+
+* <https://cache.ruby-lang.org/pub/ruby/binaries/mswin64/ruby-4.1.0-arm64-mswin64_140.zip>
+
+      SIZE: 22281257
+      SHA1: 5aab49e7b43c6d58bcbfb38b24e46d21a4e0a24e
+      SHA256: 05b34c09eee7616b2a0df1eb27fe7bb139efcfd11d67b88d27ed150f7ff63843
+      SHA512: 2148e65f39d12d00bb44d212f54afe43482b22c1ea2659307cd37df3eca6cb1a565877900a78ddd8c3bc4f50200d43081add85d21d18a29cf66c329c051cf471
+
 ## What is Ruby
 
 Ruby was first developed by Matz (Yukihiro Matsumoto) in 1993,
