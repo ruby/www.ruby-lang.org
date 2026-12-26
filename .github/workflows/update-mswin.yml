@@ -1,0 +1,119 @@
+name: Update mswin packages
+
+# ruby/actions dispatches this after it publishes the mswin packages of a
+# release. They can differ from the ones staged when the draft was created.
+# A push to master covers a post merged after that from another branch.
+
+on:
+  repository_dispatch:
+    types:
+      - mswin-packages
+  push:
+    branches: [master]
+    paths:
+      - _data/releases.yml
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Released version of Ruby'
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-mswin
+  queue: max
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    if: github.repository == 'ruby/www.ruby-lang.org'
+    env:
+      VERSION: ${{ github.event.client_payload.version || github.event.inputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+
+      - name: Find the version pushed to master
+        if: github.event_name == 'push'
+        run: |
+          git fetch --depth=1 origin "$BEFORE"
+          version=$(git diff "$BEFORE" HEAD -- _data/releases.yml | sed -n "s/^+- version: //p" | head -n 1)
+          # Packages that are not published yet are dispatched later
+          if [ -n "$version" ] && curl -fsS "https://cache.ruby-lang.org/pub/ruby/binaries/index.json?$(date +%s)" |
+              jq -e --arg version "$version" "any(.builds[]; .tags | index(\$version))" > /dev/null; then
+            echo "VERSION=$version" >> "$GITHUB_ENV"
+          fi
+        env:
+          BEFORE: ${{ github.event.before }}
+
+      - name: Check version
+        if: github.event_name != 'push' || env.VERSION
+        run: |
+          if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-(preview|rc)[0-9]+)?$ ]]; then
+            echo "Unexpected version: $VERSION" >&2
+            exit 1
+          fi
+
+      - name: Find the release entry
+        id: entry
+        if: env.VERSION
+        run: |
+          if grep -qxF -e "- version: $VERSION" _data/releases.yml; then
+            echo "branch=master" >> "$GITHUB_OUTPUT"
+          elif git fetch --depth=1 origin "refs/heads/releases/$VERSION"; then
+            git switch -c "releases/$VERSION" FETCH_HEAD
+            echo "branch=releases/$VERSION" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::$VERSION is not in _data/releases.yml yet. This workflow runs again when it is merged."
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.entry.outputs.branch
+        with:
+          repository: ruby/ruby
+          path: ruby
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        if: steps.entry.outputs.branch
+        with:
+          ruby-version: '4.0'
+
+      - name: Update data files
+        if: steps.entry.outputs.branch
+        run: |
+          (cd ruby && tool/format-release --mswin .. "$VERSION") > "$RUNNER_TEMP/mswin.patch"
+          rm -rf ruby
+          if [ -s "$RUNNER_TEMP/mswin.patch" ]; then
+            git apply "$RUNNER_TEMP/mswin.patch"
+          fi
+
+      - name: Push to the draft release
+        if: startsWith(steps.entry.outputs.branch, 'releases/')
+        run: |
+          if git diff --quiet; then exit; fi
+          git config user.name "GitHub Actions Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -a -m "Update the mswin packages for $VERSION"
+          gh auth setup-git
+          # Fails if the draft was merged and its branch deleted meanwhile. The push
+          # to master runs this workflow again.
+          git push --force-with-lease="refs/heads/$BRANCH:$(git rev-parse HEAD^)" origin "HEAD:refs/heads/$BRANCH"
+        env:
+          BRANCH: ${{ steps.entry.outputs.branch }}
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Create Pull Request
+        if: steps.entry.outputs.branch == 'master'
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          branch: mswin/${{ env.VERSION }}
+          delete-branch: true
+          commit-message: "Update the mswin packages for ${{ env.VERSION }}"
+          title: "Update the mswin packages for ${{ env.VERSION }}"
+          body: "This is an automated pull request to match the published mswin packages"

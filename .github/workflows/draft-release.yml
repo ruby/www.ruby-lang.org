@@ -47,10 +47,19 @@ jobs:
         run: |
           ruby lib/draft-release.rb "$VERSION"
 
+      - name: Fetch the tags to compare
+        run: |
+          for command in previous-tag tag; do
+            tag=$(ruby tool/ruby-version.rb $command "$VERSION")
+            git fetch --depth=1 origin "refs/tags/$tag:refs/tags/$tag" || echo "::warning::$tag was not found in ruby/ruby"
+          done
+        working-directory: ruby
+
       - name: Update data files
         run: |
           tool/format-release .. "$VERSION" . | (cd .. && git apply)
         working-directory: ruby
+        shell: bash # for pipefail
 
       - name: Cleanup ruby directory
         run: |

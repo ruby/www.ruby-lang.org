@@ -36,6 +36,26 @@ Please see the [GitHub releases](https://github.com/ruby/ruby/releases/tag/v<%= 
       SHA256: {{ release.sha256.zip }}
       SHA512: {{ release.sha512.zip }}
 
+{% if release.url.mswin_x64 or release.url.mswin_arm64 %}
+Binary packages for Windows (mswin) are also available. They need the [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+{% endif %}
+{% if release.url.mswin_x64 %}
+* <{{ release.url.mswin_x64 }}>
+
+      SIZE: {{ release.size.mswin_x64 }}
+      SHA1: {{ release.sha1.mswin_x64 }}
+      SHA256: {{ release.sha256.mswin_x64 }}
+      SHA512: {{ release.sha512.mswin_x64 }}
+{% endif %}
+{% if release.url.mswin_arm64 %}
+* <{{ release.url.mswin_arm64 }}>
+
+      SIZE: {{ release.size.mswin_arm64 }}
+      SHA1: {{ release.sha1.mswin_arm64 }}
+      SHA256: {{ release.sha256.mswin_arm64 }}
+      SHA512: {{ release.sha512.mswin_arm64 }}
+{% endif %}
+
 ## Release Comment
 
 Many committers, developers, and users who provided bug reports helped us make this release.
