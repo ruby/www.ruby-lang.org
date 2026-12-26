@@ -59,6 +59,7 @@ jobs:
         run: |
           tool/format-release .. "$VERSION" . | (cd .. && git apply)
         working-directory: ruby
+        shell: bash # for pipefail
 
       - name: Cleanup ruby directory
         run: |
