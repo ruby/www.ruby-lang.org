@@ -16,7 +16,7 @@ cgi gem'inde DoS'a yol açabilecek bir güvenlik açığı mevcuttur. Bu güvenl
 
 ### Ayrıntılar
 
-`CGI::Cookie.parse`, bazı durumlarda bir çerez dizesini ayrıştırmak için doğrusaldan daha hızlı artan bir süre harcıyordu. Metoda özel olarak hazırlanmış kötü amaçlı bir çerez dizesi verilmesi hizmet reddine yol açabilir.
+`CGI::Cookie.parse` metodunun bir çerez dizesini ayrıştırma süresi, bazı durumlarda dizenin uzunluğuna göre doğrusaldan daha hızlı artıyordu. Metoda özel olarak hazırlanmış kötü amaçlı bir çerez dizesi verilmesi hizmet reddine yol açabilir.
 
 Lütfen CGI gem'ini 0.3.5.1, 0.3.7, 0.4.2 veya daha yeni bir sürüme güncelleyin.
 
@@ -47,7 +47,7 @@ Bu güvenlik açığı yalnızca Ruby 3.1 ve 3.2'yi etkiler. Bu sürümleri kull
 Bu sorunu keşfeden [svalkanov](https://hackerone.com/svalkanov)'a teşekkürler. Ayrıca bu güvenlik açığını düzelten [nobu](https://github.com/nobu)'ya da teşekkürler.
 
 
-## CVE-2025-27221: `URI#join`, `URI#merge` ve `URI#+`'ta kullanıcı bilgisi sızıntısı
+## CVE-2025-27221: `URI#join`, `URI#merge` ve `URI#+` metotlarında kullanıcı bilgisi sızıntısı
 
 uri gem'inde kullanıcı bilgisi (userinfo) sızıntısına yol açabilecek bir güvenlik açığı mevcuttur. Bu güvenlik açığına [CVE-2025-27221](https://www.cve.org/CVERecord?id=CVE-2025-27221) CVE tanımlayıcısı atanmıştır. uri gem'ini güncellemenizi öneririz.
 
