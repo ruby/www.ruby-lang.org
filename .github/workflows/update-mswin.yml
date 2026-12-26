@@ -2,11 +2,16 @@ name: Update mswin packages
 
 # ruby/actions dispatches this after it publishes the mswin packages of a
 # release. They can differ from the ones staged when the draft was created.
+# A push to master covers a post merged after that from another branch.
 
 on:
   repository_dispatch:
     types:
       - mswin-packages
+  push:
+    branches: [master]
+    paths:
+      - _data/releases.yml
   workflow_dispatch:
     inputs:
       version:
@@ -17,6 +22,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: update-mswin
+  queue: max
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -24,20 +33,35 @@ jobs:
     env:
       VERSION: ${{ github.event.client_payload.version || github.event.inputs.version }}
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+
+      - name: Find the version pushed to master
+        if: github.event_name == 'push'
+        run: |
+          git fetch --depth=1 origin "$BEFORE"
+          version=$(git diff "$BEFORE" HEAD -- _data/releases.yml | sed -n "s/^+- version: //p" | head -n 1)
+          # Packages that are not published yet are dispatched later
+          if [ -n "$version" ] && curl -fsS "https://cache.ruby-lang.org/pub/ruby/binaries/index.json?$(date +%s)" |
+              jq -e --arg version "$version" "any(.builds[]; .tags | index(\$version))" > /dev/null; then
+            echo "VERSION=$version" >> "$GITHUB_ENV"
+          fi
+        env:
+          BEFORE: ${{ github.event.before }}
+
       - name: Check version
+        if: github.event_name != 'push' || env.VERSION
         run: |
           if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-(preview|rc)[0-9]+)?$ ]]; then
             echo "Unexpected version: $VERSION" >&2
             exit 1
           fi
 
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: master
-          persist-credentials: false
-
       - name: Find the release entry
         id: entry
+        if: env.VERSION
         run: |
           if grep -qxF -e "- version: $VERSION" _data/releases.yml; then
             echo "branch=master" >> "$GITHUB_OUTPUT"
@@ -45,7 +69,7 @@ jobs:
             git switch -c "releases/$VERSION" FETCH_HEAD
             echo "branch=releases/$VERSION" >> "$GITHUB_OUTPUT"
           else
-            echo "::warning::$VERSION is not in _data/releases.yml yet. Run this workflow again after adding it."
+            echo "::warning::$VERSION is not in _data/releases.yml yet. This workflow runs again when it is merged."
           fi
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -77,7 +101,9 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -a -m "Update the mswin packages for $VERSION"
           gh auth setup-git
-          git push origin "HEAD:refs/heads/$BRANCH"
+          # Fails if the draft was merged and its branch deleted meanwhile. The push
+          # to master runs this workflow again.
+          git push --force-with-lease="refs/heads/$BRANCH:$(git rev-parse HEAD^)" origin "HEAD:refs/heads/$BRANCH"
         env:
           BRANCH: ${{ steps.entry.outputs.branch }}
           GH_TOKEN: ${{ github.token }}
