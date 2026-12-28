@@ -4,7 +4,7 @@ navigation:
 - text: İndirin
   url: /tr/documentation/installation/
   submenu:
-  - text: Installing Ruby
+  - text: Ruby'yi Kurun
     url: /tr/documentation/installation/
   - text: İndirin
     url: /tr/downloads/
