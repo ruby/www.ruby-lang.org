@@ -27,9 +27,7 @@ Rubyの不具合や機能追加の要望などは[Redmine(問題追跡システ�
 開発中のソースコードを取得できます。
 詳しくは[リポジトリガイド](/ja/documentation/repository-guide)のページを参照してください。
 
-また、毎日、日本時間の午後10時頃に、開発版系列(現在はRuby
-{{ site.data.downloads.nightly_snapshot.version }})および安定版系列(現在はRuby
-{{ site.data.downloads.stable_snapshots[0].version }})のソースコードのスナップショットを作成しています。
+また、毎日、開発版系列および安定版系列のソースコードのスナップショットを作成しています。
 それぞれ、以下のリンクからダウンロードできます。
 
 * [開発版スナップショット][3]
