@@ -8,7 +8,7 @@ lang: ja
 ---
 
 {% assign release = site.data.releases | where: "version", "4.1.0" | first %}
-Ruby {{ release.version }} が公開されました。Ruby 4.1 では、ZJIT の高速化、メモリ使用量の削減、OpenSSL と RubyGems での耐量子計算機暗号 (PQC) への対応、Ractor ごとのガベージコレクション、Windows での YJIT 対応と公式バイナリの提供など、多くの改善が行われています。
+Ruby {{ release.version }} が公開されました。Ruby 4.1 では、ZJIT の高速化、メモリ使用量の削減、標準ライブラリ全体での耐量子計算機暗号 (PQC) への対応、Ractor ごとのガベージコレクション、Windows での YJIT 対応と公式バイナリの提供など、多くの改善が行われています。
 
 ## ZJIT の高速化
 
@@ -63,7 +63,7 @@ PQC に関連する Ruby 4.1 のおもな変更点:
   いなければ RSA を使います。署名は `gem install -P HighSecurity` で
   検証できます。RubyGems と Bundler は gem サーバーへの接続に ML-DSA の
   クライアント証明書も使えます。[[GH-rubygems #9697]] [[GH-rubygems #10174]]
-* dRuby (`drb` ライブラリ) は、既存の `:SSL*` 設定オプションと、
+* dRuby (drb ライブラリ) は、既存の `:SSL*` 設定オプションと、
   Ruby 4.1 で追加された `:SSLContext` オプションのどちらでも、drbssl
   プロトコルで PQC を使えます。両側が OpenSSL 3.5 以降を使う場合、
   X25519MLKEM768 などのハイブリッド PQC 鍵交換がデフォルトで使われ、
