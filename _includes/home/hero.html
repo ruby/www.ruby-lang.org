@@ -16,7 +16,7 @@
     <!-- Loading Indicator -->
     <div id="hero-loader" class="absolute inset-0 z-20 flex items-center justify-center bg-transparent">
       <div id="loader-gem-shape" class="relative w-28 h-28 animate-pulse">
-        <img src="/images/home/hero/bg-ruby.svg" alt="Loading..." class="w-full h-auto">
+        <img src="/images/home/hero/bg-ruby.svg" alt="{{ home.hero.loader_alt | default: en_home.hero.loader_alt | escape }}" class="w-full h-auto">
         <div id="loader-percentage" class="absolute inset-0 flex items-center justify-center text-white font-semibold text-lg mt-[-24px]">
           <span id="loader-number" class="text-2xl">0</span><span class="font-light text-base ml-0.5">%</span>
         </div>
@@ -78,7 +78,7 @@
     <div data-hero-layer="gem-content" class="absolute top-0 left-1/2 -translate-x-1/2 w-[1176px] md:w-[1470px] h-[496px] md:h-[620px] z-10 pointer-events-none">
       <!-- Ruby Gem SVG Background  -->
       <img src="/images/home/hero/bg-ruby.svg"
-           alt="Ruby"
+           alt="{{ home.hero.gem_alt | default: en_home.hero.gem_alt | escape }}"
            data-hero-layer="gem"
            class="absolute w-[22.4rem] md:w-[28rem] h-auto left-0 right-0 top-0 bottom-0 mx-auto my-auto mt-[7.6rem] md:mt-[9.5rem] opacity-0">
 
